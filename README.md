@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi I'm Kang Hyojeong 🦕
+
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=ahyohyo&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/ahyohyo"
+  width="600"
+  height="300"
+/>
+</a>
+
 
 <!--
 **ahyohyo/ahyohyo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
